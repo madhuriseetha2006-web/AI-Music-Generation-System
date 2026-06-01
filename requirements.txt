@@ -1,0 +1,7 @@
+music21
+tensorflow
+numpy
+pretty_midi
+pygame
+matplotlib
+keras
